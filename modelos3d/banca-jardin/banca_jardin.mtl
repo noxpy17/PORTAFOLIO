@@ -1,0 +1,17 @@
+# Materiales de la banca
+newmtl HierroNegro
+Ka 0.000 0.000 0.000
+Kd 0.030 0.032 0.035
+Ks 0.350 0.350 0.350
+Ns 120.0
+d 1.0
+illum 2
+
+newmtl Madera
+Ka 0.000 0.000 0.000
+Kd 1.000 0.800 0.600
+Ks 0.120 0.100 0.080
+Ns 40.0
+d 1.0
+illum 2
+map_Kd madera.png
